@@ -1,0 +1,13 @@
+{
+  "_comment": "SIMULATED sample Cloud Guard posture document, hand-written to demo the auditor. Not an exported OCI object.",
+  "target": {"scope": "COMPARTMENT", "covers_subtree": true},
+  "detector_rules": [
+    {"name": "open-security-group", "risk": "HIGH", "enabled": true},
+    {"name": "public-bucket", "risk": "CRITICAL", "enabled": true}
+  ],
+  "responder_rules": [
+    {"name": "open-security-group", "risk": "HIGH", "enabled": true},
+    {"name": "public-bucket", "risk": "CRITICAL", "enabled": true}
+  ],
+  "silenced": []
+}
